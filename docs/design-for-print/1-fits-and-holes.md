@@ -109,6 +109,21 @@ let the coupon decide. Correction (2026-10-29, review): the hinge row was a per-
   pushed it out and it had to be glued. It was the tightest of the three, so the range did not bracket the fit from above.
   A next set at -0.15, -0.25 and -0.35 is modelled, not printed. Test a press fit by bumping it, not only by whether it seats.
 
+## Pressing a printed part onto LEGO studs (designed 2026-11-14, *untested here*)
+
+Published LEGO System sizes: stud 4.8 mm across, 1.7 mm tall, 8.0 mm pitch; a 2x4 brick is 31.8 x 15.8 mm. A brick's
+underside grips each stud between the outer wall and a tube in the middle of each four studs, so the numbers follow
+from the stud layout: wall 1.5 mm = (15.8 - 2 x (4 + 2.4)) / 2; tube outer diameter 6.51 mm = 2 x (4 x sqrt 2 - 2.4).
+For a print:
+- Make the tubes solid (a 4.8 mm bore leaves a 0.7-0.8 mm wall, two lines or gap fill: the least consistent surface).
+- Keep the cavity about 2.6 mm deep (stud + 0.9 for the sag of the bridged roof); its roof spans 12.8 mm with no
+  support, and nothing can clear support out of it.
+- 45 degree chamfers of about 0.3 mm at the cavity mouth, round each tube foot and round the outside bottom edge: the
+  first layer squashes outward exactly where the studs go in.
+- Rigid PLA can't flex like the brand's ABS, and concave walls print small while convex tubes print big, so sweep the
+  clearance (wall moved out and tube shrunk by the same amount) on the loose side: 0.20 / 0.15 / 0.10 / 0.05 mm, four
+  2x4 slices marked 1-4 notches. Result goes here once printed.
+
 ## Sources
 
 CNC Kitchen, "Are our heat-set insert datasheets wrong?" (2026) and "Threaded inserts, cheap vs expensive" (2019);

@@ -33,7 +33,7 @@ number from a guide written for another printer is a starting point for a coupon
 | 7 | [assembly and prototyping](design-for-print/7-assembly-and-prototyping.md) | part count, self-locating parts, one-way fits, insertion paths, tolerance stacks, the print-fit-revise loop |
 | 8 | [this printer and the calibration coupons](design-for-print/8-printer-and-calibration.md) | elephant foot, compensation settings, supports and their scars, calibration, the coupon set to print and measure |
 | 9 | [tools worth owning](design-for-print/9-tools.md) | what each tool enables, rough cost, what to ask the builder |
-| 10 | [solved mechanisms](design-for-print/10-solved-mechanisms.md) | **check here before designing any joint**: twist-lock seam, servo spline hub, side-entry servo mount, crush-rib socket, friction-hinge plate, each with numbers, failed versions and status |
+| 10 | [solved mechanisms](design-for-print/10-solved-mechanisms.md) | **check here before designing any joint**: twist-lock seam, servo spline hub, side-entry servo mount, crush-rib socket, keyed lift-off peg, friction-hinge plate, each with numbers, failed versions and status |
 
 ## 0. Design for the builder: walk this list before publishing any part
 

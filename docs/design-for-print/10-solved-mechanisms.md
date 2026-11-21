@@ -121,6 +121,31 @@ Failed version: a plain plug with a flat flange and no ribs stood proud of the s
 wall touches at one point, and in the model it would have seated flush, so the plug probably never went all the way in (not
 measured).
 
+## Keyed square peg with crush ribs (a part that lifts off and goes back one way only)
+
+**Status: printed as test pieces, one size loose and the next stuck; the size between is not yet printed.**
+
+**Use it when** one printed part sits on another under gravity, must come off by hand (swappable heads, lids, caps),
+must not wobble, and must go on facing one way. It is the crush-rib socket above with a square peg and a key.
+
+**Motion:** push straight down onto the peg, cut corner to cut corner; pull straight up.
+
+A 7 mm square peg 8 mm tall, one corner chamfered 1.4 mm; a 7.8 mm square socket 9.2 mm deep with that corner left
+solid, so the three wrong ways collide (checked with a boolean: 0 overlap the right way). The peg body is 0.4 mm clear
+per side and never touches. Eight ribs, two per face (1.6 mm wide at the root, 0.6 at the tip, stopping 0.6 mm short
+of the tip), do the gripping; 0.8 mm lead-in on the peg tip, 0.4 on the socket mouth. The peg prints tip up on its
+part; the socket prints mouth down on the bed. The part lands on **one named seat**: a square ring round the peg
+(12 mm outside, 9 inside); everything else under it sits 0.7 mm lower, so a first-layer bump can't hold it up. End the
+socket in a 45 degree pyramid so no support grows into it (section 1, LEGO entry).
+
+Rib reach past the socket wall, four pegs into one 12 mm socket block (2.1 mm wall), PLA, 0.2 mm layers:
+**0.00 = a bit loose; +0.10 = went in well and could not be pulled out again; +0.20 and +0.30 not needed.** So the
+window for "holds and still comes off" is narrower than 0.1 mm: sweep in 0.03 to 0.05 steps round +0.05, and make the
+test peg's base big enough to grip, or the "can't get it out" result is partly a handle problem. A stuck peg also
+uses up the only socket block: print two.
+
+Failed on the way: a peg with no key fitted four ways; a flat-roofed socket filled with support.
+
 ## Ear-and-post second mount inside a shell
 
 **Use it when** a part inside a shell is located by a plug in a hole, nothing may show on the outside, and glue alone

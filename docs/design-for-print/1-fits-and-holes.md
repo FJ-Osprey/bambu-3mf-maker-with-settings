@@ -109,7 +109,7 @@ let the coupon decide. Correction (2026-10-29, review): the hinge row was a per-
   pushed it out and it had to be glued. It was the tightest of the three, so the range did not bracket the fit from above.
   A next set at -0.15, -0.25 and -0.35 is modelled, not printed. Test a press fit by bumping it, not only by whether it seats.
 
-## Pressing a printed part onto LEGO studs (designed 2026-11-14, *untested here*)
+## Pressing a printed part onto LEGO studs (designed 2026-11-14, first fit result 2026-11-21)
 
 Published LEGO System sizes: stud 4.8 mm across, 1.7 mm tall, 8.0 mm pitch; a 2x4 brick is 31.8 x 15.8 mm. A brick's
 underside grips each stud between the outer wall and a tube in the middle of each four studs, so the numbers follow
@@ -122,7 +122,15 @@ For a print:
   first layer squashes outward exactly where the studs go in.
 - Rigid PLA can't flex like the brand's ABS, and concave walls print small while convex tubes print big, so sweep the
   clearance (wall moved out and tube shrunk by the same amount) on the loose side: 0.20 / 0.15 / 0.10 / 0.05 mm, four
-  2x4 slices marked 1-4 notches. Result goes here once printed.
+  2x4 slices marked 1-4 notches.
+- **Result (PLA, 0.4 nozzle, 0.2 mm layers, one print): 0.05 fit best**, the tightest of the four. Nothing tighter was
+  printed, so 0.00 is untested; start the next sweep at 0.10 / 0.05 / 0.00.
+- Give the cavity a 45 degree vaulted roof above the 2.6 mm (a hip roof over the rectangle, with a cone flaring out
+  from each tube). A pocket that opens onto the bed counts as "build plate" to the slicer: with tree supports set to
+  "on build plate only" a flat-roofed cavity was filled with support (about 2,300 support moves in the sliced file),
+  "don't support bridges" changed nothing, and the vault took it to 5 specks. Same for any blind socket printed mouth
+  down: end it in a 45 degree pyramid, not a flat roof. Count the support inside the pocket in the sliced file
+  (`gcode_features.py`, or the preview) before a print that needs supports elsewhere.
 
 ## Sources
 

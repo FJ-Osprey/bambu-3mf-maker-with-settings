@@ -25,7 +25,7 @@ number from a guide written for another printer is a starting point for a coupon
 |---|---|---|
 | 0 | this page | design for the builder (the checklist), how to hold two parts together, what is not yet measured |
 | 1 | [fits and holes](design-for-print/1-fits-and-holes.md) | hole shrink by orientation, teardrops, counterbores, slicer hole compensation, clearances, press fits, coupons, reaming |
-| 2 | [materials and orientation](design-for-print/2-materials-and-orientation.md) | PLA and PETG numbers, layer-line weakness, which way to lay a part, PLA vs PETG vs ASA/nylon, slicer settings for strength |
+| 2 | [materials and orientation](design-for-print/2-materials-and-orientation.md) | PLA and PETG numbers, layer-line weakness, which way to lay a part, PLA vs PETG vs ASA/nylon, slicer settings for strength, painting PLA/PETG/TPU |
 | 3 | [screws, inserts, nuts](design-for-print/3-screws-inserts-nuts.md) | pilot holes for self-tapping screws, heat-set inserts, nut traps, creep and preload |
 | 4 | [micro servo](design-for-print/4-micro-servo.md) | coupling a printed part to an SG90/MG90S spline, mounting the case |
 | 5 | [location, retention, latches](design-for-print/5-location-retention-latches.md) | every part needs a place to sit; snap-fit formulas and limits; hinges, dovetails, bayonets, magnets; checks per load direction |

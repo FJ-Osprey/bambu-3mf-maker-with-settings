@@ -123,7 +123,10 @@ measured).
 
 ## Keyed square peg with crush ribs (a part that lifts off and goes back one way only)
 
-**Status: printed as test pieces, one size loose and the next stuck; the size between is not yet printed.**
+**Status: printed as test pieces at three rib sizes (2026-11-22). Rib interference 0.00 mm was a bit loose, 0.10 went
+in well and then could not be pulled out, and 0.05 (printed as a slice cut from the real part) pushes on, seats and
+is the size to use. The usable window is under 0.1 mm wide, so print the slice before the whole part. Not yet tried:
+many on/off cycles, or the joint after painting (keep paint off the peg and out of the socket).**
 
 **Use it when** one printed part sits on another under gravity, must come off by hand (swappable heads, lids, caps),
 must not wobble, and must go on facing one way. It is the crush-rib socket above with a square peg and a key.

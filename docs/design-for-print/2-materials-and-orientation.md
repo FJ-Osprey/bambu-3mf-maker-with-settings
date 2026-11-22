@@ -71,7 +71,40 @@ relaxes; a latch held bent relaxes). Form holds, friction doesn't: teeth, ledges
 - **Brick layers** (Bambu Studio/Orca option that staggers walls) gained 10-14 % layer adhesion in one test (CNC
   Kitchen, 2024) (*untested here*).
 
+## Painting printed parts (looked up 2026-11-22; nothing here is tested on our printer yet)
+
+- **PLA takes water-based acrylic paint well, even with no primer.** A paint maker's adhesion tests (Golden Artist
+  Colors, cross-cut tape test) found PLA and PETG "by far the easiest" printed plastics to coat, with excellent
+  adhesion of thin acrylics on the bare print. Primer is still worth it for an even colour and to show flaws.
+- **The usual order:** remove supports, sand only where layer lines matter (220-320 grit, then 400-600; go easy near
+  fine detail), wash off dust, spray two thin coats of primer, paint in thin coats, finish with one or two thin coats
+  of clear (matte or gloss). Start and end each spray pass off the part. Let it harden for days before handling hard.
+- **Filler primer** (a thick spray primer, e.g. Rust-Oleum Filler Primer) hides layer lines but also fills engraved
+  lines and small relief. On a part whose detail is fine relief, use ordinary thin primer instead.
+- **Solvents:** avoid paints listing acetone, dichloromethane, tetrahydrofuran or ethyl acetate on bare PLA (All3DP).
+  Solvent spray cans over a cured primer coat are the common practice; spray thin and test on a scrap print first.
+  Keep drying parts away from heat: PLA softens from about 55 °C.
+- **Filament colour under paint:** it matters little once primed; the primer colour sets the result (white under
+  bright colours, grey as neutral, black under dark schemes). Grey filament or primer shows sanding flaws best.
+  White filament needs the fewest coats under light colours; black needs the most.
+- **Paint adds thickness: roughly 0.02 to 0.3 mm per surface** for primer plus paint (one finishing guide; sprayed is
+  at the thin end). That is as large as a whole press-fit window. **Mask every fit surface** (pegs, sockets, stud
+  cavities, snap arms, sliding faces) or leave them bare, and do the fit test on unpainted parts.
+- **TPU:** the same tests found acrylics adhere poorly to bare TPU and a plastic adhesion primer was needed. Ordinary
+  paint also cracks when the part bends. Use a flexible coating (leather paint such as Angelus, or a rubber dip
+  coating), in thin coats, and flex a painted test piece before trusting it. Printing TPU in the final colour is the
+  safer plan.
+- **PETG and PETG-CF:** paint as PETG. Reports disagree: the adhesion tests above found bare PETG easy, while several
+  hobby guides call it slick and recommend scuffing (about 220 grit), washing and a plastic primer. Do the prep; it
+  costs little. The carbon-fibre fill leaves a matte, slightly rough surface, and nothing found says it hurts
+  adhesion; no source tested PETG-CF itself.
+- **Paint is not a wear surface.** Acrylic films scuff under handling; a clear coat helps. Edges and anything that
+  rubs will show the filament colour, which argues for printing in a colour close to the final one.
+
 ## Sources
+
+Painting: Golden Artist Colors "Hand-Painting 3D Prints with Acrylics"; Formlabs "How to Prime and Paint 3D Printed
+Parts"; All3DP "Painting PLA"; kapycad painting and priming guide (coat thickness); QIDI flexible armor guide (TPU).
 
 Bambu PLA Basic TDS, PETG Basic TDS V3.0 and filament guide; Prusament PLA TDS; Bambu wiki A1 mini FAQ and filament
 material table; CNC Kitchen: "Comparing PLA, PETG & ASA", "What's stronger, 3D prints or wood", "The effect of

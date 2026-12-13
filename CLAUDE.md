@@ -61,3 +61,8 @@ a specific build) live in their own repos, not here. One exception: `talkbot-hea
   but keeps the template's type and temperatures (TPU, 220 °C). The tool's checker still reports
   PASS. Fix prompt: `prompts/fix-3mf-filament-slot-mismatch.md` (gitignored, mini only). Until it's
   fixed, open the STL in Bambu Studio and pick the filament profile by hand.
+  Seen again 2026-12-13 on a PLA run: slot 1 sliced as TPU (30 °C hot plate, 45 °C textured, 230 °C first layer) and
+  the TPU volumetric limit made a plate 2h04m instead of 1h20m. A workaround that was read back from the sliced gcode:
+  copy every per-filament list value of the template's "Bambu PLA Basic" slot into slot 1 of
+  `Metadata/project_settings.config`. Separately, `support_threshold_angle=15` (via `bambu_sweep.py --write`) kept tree
+  supports to a near-flat toe underside on a figure part; at the default 30 they climbed its visible front.

@@ -57,6 +57,10 @@ The classic rules (Boothroyd and Dewhurst, as summarised in the LibreTexts DFM c
    and, if the lesson is general, in these files. A fit that was "a hair snug" is a number to write down next to the
    clearance that produced it.
 5. **Revise one variable at a time**, reprint the coupon, then print the part.
+6. **Plan for fits that only work once.** A pressed insert, a glued joint or a snap with no release usually can't be
+   pulled apart to try the next size. Before printing coupons, mark each fit reversible or one-way. For one-way fits
+   print two or three copies of every size and put a small poke-out hole behind each coupon pocket (coupons only), so
+   a stuck insert can be pushed out and the test repeated.
 
 ## Sources
 

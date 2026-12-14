@@ -135,6 +135,9 @@ For a print:
   "don't support bridges" changed nothing, and the vault took it to 5 specks. Same for any blind socket printed mouth
   down: end it in a 45 degree pyramid, not a flat roof. Count the support inside the pocket in the sliced file
   (`gcode_features.py`, or the preview) before a print that needs supports elsewhere.
+- **Third result (2026-12-14, a 2x2 underside sweep 0.10 / 0.05 / 0.00 against real bricks): 0.00 fit best**, again the
+  tightest; next sweep goes negative. Printed **studs** pressed into a real brick were all too loose from 4.65 to 4.80 mm
+  (published size 4.8): small printed cylinders come out undersized, so sweep studs from about 4.85 upward.
 
 ## Sources
 

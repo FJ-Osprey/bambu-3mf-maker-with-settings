@@ -111,3 +111,14 @@ material table; CNC Kitchen: "Comparing PLA, PETG & ASA", "What's stronger, 3D p
 extrusion width", "Brick layers", temperature vs strength video; Strojniški vestnik short-term creep study (PLA, ABS,
 CPE, PC, nylon); mechanics.ju.se creep chapter; University of Warmia and Mazury layer-height study; Springer review
 (10.1007/s00170-023-11270-y); Rahix design guide; Hubs FDM design guide.
+
+## Multicolour parts: one colour per height band
+
+- Colour changes cost time per *layer that holds more than one colour*, not per copy. Design a small multicolour part as a
+  flat stepped relief: each colour is one height band, each band's outline lies inside the band below, and small details
+  (eyes, a logo) are holes down to a lower colour. Settled (Bambu wiki, "multi-color printing": fewer multicolour layers
+  and more copies per plate mean less waste).
+- Sliced example (A1 mini, AMS Lite, 2026-12; slicer estimates, not yet printed): a 33 x 54 x 6.2 mm four-colour figure
+  keychain in five bands has 4 changes per plate. One copy 27 min and 6.7 g, eleven copies 2 h 4 min and 42.5 g.
+- PLA is slightly see-through, yellow most of all: a thin light band over a dark one looks dull. In a single-colour band
+  extra thickness costs no changes, so make it thicker (*untested here*: 1.4 mm yellow over blue, 0.8 mm blue over black).

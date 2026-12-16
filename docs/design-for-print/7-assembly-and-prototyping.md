@@ -61,6 +61,10 @@ The classic rules (Boothroyd and Dewhurst, as summarised in the LibreTexts DFM c
    pulled apart to try the next size. Before printing coupons, mark each fit reversible or one-way. For one-way fits
    print two or three copies of every size and put a small poke-out hole behind each coupon pocket (coupons only), so
    a stuck insert can be pushed out and the test repeated.
+7. **Check that a sweep really varies.** Before printing, compare the volumes (or a key dimension) of the swept
+   pieces: if they are identical, the swept value never reached the geometry (a default fixed at load time is the
+   usual cause). One such sweep printed twice before anyone noticed. And cut holes after every union: a base added
+   under a post after its hole was cut sealed the hole.
 
 ## Sources
 

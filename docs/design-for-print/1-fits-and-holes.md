@@ -138,6 +138,8 @@ For a print:
 - **Third result (2026-12-14, a 2x2 underside sweep 0.10 / 0.05 / 0.00 against real bricks): 0.00 fit best**, again the
   tightest; next sweep goes negative. Printed **studs** pressed into a real brick were all too loose from 4.65 to 4.80 mm
   (published size 4.8): small printed cylinders come out undersized, so sweep studs from about 4.85 upward.
+- **Fourth result (2026-12-16):** printed studs swept 4.90 / 5.00 / 5.10 / 5.20 under a real brick: **5.10 best**, so
+  draw printed studs about 0.3 mm over LEGO's 4.8. Undersides swept 0.00 / -0.05 / -0.10: **0.00 best**, both bracketed.
 
 ## Sources
 

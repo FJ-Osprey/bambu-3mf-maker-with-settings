@@ -66,3 +66,11 @@ a specific build) live in their own repos, not here. One exception: `talkbot-hea
   copy every per-filament list value of the template's "Bambu PLA Basic" slot into slot 1 of
   `Metadata/project_settings.config`. Separately, `support_threshold_angle=15` (via `bambu_sweep.py --write`) kept tree
   supports to a near-flat toe underside on a figure part; at the default 30 they climbed its visible front.
+- **Using the real spools (2026-12-17).** When a plate is opened in Bambu Studio (2.9), slot 1 set to a loaded spool and
+  the file saved, slot 1's whole column in `Metadata/project_settings.config` changes: about 160 per-filament values
+  (preset name, colour, vendor, temps, fans, cost), not just the name. To make new 3MFs start on that spool, copy
+  the whole column from the saved file into slot 1; a name alone would sit on top of another preset's numbers. The
+  same save can also switch the process preset (seen: a custom profile became "0.20mm Standard", 2 walls instead of 3).
+  Not yet confirmed: whether Studio then maps the plate to the right AMS slot on its own at Print. Reading the AMS
+  live is also possible over the printer's local MQTT (`pushall` report, tray colour and type), which needs the
+  printer's LAN access code; not tried.

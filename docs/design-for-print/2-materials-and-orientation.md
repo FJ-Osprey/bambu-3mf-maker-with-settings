@@ -90,6 +90,14 @@ relaxes; a latch held bent relaxes). Form holds, friction doesn't: teeth, ledges
 - **Paint adds thickness: roughly 0.02 to 0.3 mm per surface** for primer plus paint (one finishing guide; sprayed is
   at the thin end). That is as large as a whole press-fit window. **Mask every fit surface** (pegs, sockets, stud
   cavities, snap arms, sliding faces) or leave them bare, and do the fit test on unpainted parts.
+- **Shallow impressions for marker or paint-pen colour (a figure's face, a logo; 2026-12-19, not yet printed):** instead
+  of a separate coloured insert, cut the shape about 0.5 mm into the surface and fill it with a marker or paint pen;
+  the edge of the recess keeps the line clean. Cut the depth from the curved surface, not a flat floor: a flat floor
+  is deep at one edge of the shape and shallow at the other. In a CSG library, cut `shape_prism - surface_offset_inward`
+  (for a near-round part, the part scaled toward its axis by the depth). **Do not** cut
+  `shape_prism ^ (part - part_shifted_by_depth)`: that solid shares the part's own surface, and subtracting it left
+  zero-volume shards and a false tunnel (genus 1) on a real mesh. Check one solid, genus unchanged, and the wall left
+  behind the recess.
 - **TPU:** the same tests found acrylics adhere poorly to bare TPU and a plastic adhesion primer was needed. Ordinary
   paint also cracks when the part bends. Use a flexible coating (leather paint such as Angelus, or a rubber dip
   coating), in thin coats, and flex a painted test piece before trusting it. Printing TPU in the final colour is the

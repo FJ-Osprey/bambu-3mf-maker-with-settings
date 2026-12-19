@@ -98,6 +98,21 @@ relaxes; a latch held bent relaxes). Form holds, friction doesn't: teeth, ledges
   `shape_prism ^ (part - part_shifted_by_depth)`: that solid shares the part's own surface, and subtracting it left
   zero-volume shards and a false tunnel (genus 1) on a real mesh. Check one solid, genus unchanged, and the wall left
   behind the recess.
+- **A small part in a second colour, printed separately and pegged in (a hat's feather; 2026-12-19, not yet printed):**
+  print it lying flat in its own colour and peg it into the main part, instead of tilting the main part for one colour
+  change (that still left the root in the wrong colour and printed the main part's joint at an angle). Two traps:
+  - **The peg must point the way the whole part slides in.** A peg angled off the part's own line drags the visible
+    part sideways as it goes in, so the host needs a groove along that path, which shows. Sweep the whole part back
+    along the insertion line and subtract that from the host; check the cut beyond the hole is near zero.
+  - **Size clearance in the printable direction only.** Shrinking a flat-printed peg's thickness by 0.05-0.15 mm lifts
+    it off the bed by less than a layer. Keep it flush with the part's bed face at full thickness, give the hole the
+    thickness gap, and sweep the width. Label the sizes with bumps on a sprue runner; 0.25 mm dimples on a 2 mm peg
+    tip don't print.
+  - If the hole can't run through without hitting something, add a thin push-out channel from its end to an outside
+    face, and check a pin of the planned size passes end to end against the finished mesh.
+- **Game-asset meshes: thin parts are often alpha-textured cards.** A feather, leaf or strand of hair in a game model
+  is usually a flat rectangle whose shape lives in the texture's alpha. Printing the mesh gives a slab. Trace the
+  outline from the alpha (threshold 0.5, mapped through the card's UVs into its plane) and print that.
 - **TPU:** the same tests found acrylics adhere poorly to bare TPU and a plastic adhesion primer was needed. Ordinary
   paint also cracks when the part bends. Use a flexible coating (leather paint such as Angelus, or a rubber dip
   coating), in thin coats, and flex a painted test piece before trusting it. Printing TPU in the final colour is the

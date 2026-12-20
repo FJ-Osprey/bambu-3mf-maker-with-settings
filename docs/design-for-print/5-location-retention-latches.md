@@ -33,6 +33,19 @@ printed parts are not).
   concentration chart); arm at least 3 perimeters thick (1.2 mm at a 0.4 nozzle) so it is solid wall, 5 mm or more
   wide, 8 mm or more long; entry ramp 30° (guides range 20-45°; steeper pushes harder); catch overlap from the formula,
   not a guide's number (one guide's worked example contradicts its own formula) (*disputed* in the details).
+- **Split snap pin (a slotted round pin with a lip, the joint that snaps in and still turns):** found in design review,
+  *not yet printed*. (1) A lip that runs all the way round each prong cannot pass its hole however far the prongs
+  close: closing moves each prong toward the slot, so the lip's ends beside the slot only slide sideways and stay
+  outside the hole. Cut flats on the lip and its ramp, perpendicular to the slot, low enough that the closed lip's
+  corners clear the smallest hole (work it out from the lip radius, the hole radius and the deflection). Commercial
+  printed snap pins have flat sides for this reason, and the flats also print well: lay the pin flat with the flats
+  top and bottom and the slot standing, so the prongs bend in the layer plane and any support lands on a flat that
+  doesn't bear. (2) A rounded slot end meant to relieve the prong root is lost if the pin is joined to its body
+  afterwards: cut the relief after the join. (3) The prong's bending length runs from the slot root to the lip, so a
+  longer bearing wall gives longer, gentler prongs.
+- **Check a cutter's shape by its area, not one point.** A 2D polygon wound clockwise is empty in some CAD kernels
+  (Clipper-based ones such as manifold3d), so a roof or key added that way silently disappears; a point check that
+  lands where the part is solid either way still passes. Assert the polygon's area is positive.
 - **Don't leave it bent.** A snap arm should be deflected only while it goes together and sit relaxed in service
   (Hubs). PLA held bent creeps: it takes a permanent set and loses force over days (mechanics.ju.se; an older 2018 clip
   test found PLA clips set but still clamped). A latch that is designed to sit slightly bent to pull a seam shut (the

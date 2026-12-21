@@ -34,7 +34,13 @@ printed parts are not).
   wide, 8 mm or more long; entry ramp 30° (guides range 20-45°; steeper pushes harder); catch overlap from the formula,
   not a guide's number (one guide's worked example contradicts its own formula) (*disputed* in the details).
 - **Split snap pin (a slotted round pin with a lip, the joint that snaps in and still turns):** found in design review,
-  *not yet printed*. (1) A lip that runs all the way round each prong cannot pass its hole however far the prongs
+  First print (PLA, 6.0 pin, 0.2-0.4 mm lips, prongs about 7 mm long): it turned well but never snapped and pulled
+  straight out. (0) Three lessons from that: put the lip's catch corner clearly past the catch face (0.3 mm or more)
+  with the parts pushed home, never flush, or print error keeps it inside the hole, where it only rubs; a lip of
+  0.2-0.4 mm is about the size of the rounding a printed corner gets, so it acts as a bump that ramps both ways;
+  and a pull on a lip that stands out from a prong bends the prong inward, so hook the lip's back face back 10-15
+  degrees (free when the lip's profile lies in the layer plane). To afford a lip of 0.5 mm or more within PLA's
+  strain, lengthen the prong (deflection goes with length squared). Second round not yet printed. (1) A lip that runs all the way round each prong cannot pass its hole however far the prongs
   close: closing moves each prong toward the slot, so the lip's ends beside the slot only slide sideways and stay
   outside the hole. Cut flats on the lip and its ramp, perpendicular to the slot, low enough that the closed lip's
   corners clear the smallest hole (work it out from the lip radius, the hole radius and the deflection). Commercial

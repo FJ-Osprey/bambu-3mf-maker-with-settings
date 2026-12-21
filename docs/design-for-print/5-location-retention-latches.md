@@ -40,7 +40,10 @@ printed parts are not).
   0.2-0.4 mm is about the size of the rounding a printed corner gets, so it acts as a bump that ramps both ways;
   and a pull on a lip that stands out from a prong bends the prong inward, so hook the lip's back face back 10-15
   degrees (free when the lip's profile lies in the layer plane). To afford a lip of 0.5 mm or more within PLA's
-  strain, lengthen the prong (deflection goes with length squared). Second round not yet printed. (1) A lip that runs all the way round each prong cannot pass its hole however far the prongs
+  strain, lengthen the prong (deflection goes with length squared). A closing prong tilts, so everything past the
+  lip (ramp, any tail) moves in further than the lip, by about 1.5 x the lip's travel per prong length past it: widen
+  the slot toward the tip or the tips meet before the lip clears. Check passage with the prongs tilted, not slid.
+  Second round not yet printed. (1) A lip that runs all the way round each prong cannot pass its hole however far the prongs
   close: closing moves each prong toward the slot, so the lip's ends beside the slot only slide sideways and stay
   outside the hole. Cut flats on the lip and its ramp, perpendicular to the slot, low enough that the closed lip's
   corners clear the smallest hole (work it out from the lip radius, the hole radius and the deflection). Commercial

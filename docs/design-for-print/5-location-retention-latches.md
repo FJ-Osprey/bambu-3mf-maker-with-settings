@@ -43,7 +43,8 @@ printed parts are not).
   strain, lengthen the prong (deflection goes with length squared). A closing prong tilts, so everything past the
   lip (ramp, any tail) moves in further than the lip, by about 1.5 x the lip's travel per prong length past it: widen
   the slot toward the tip or the tips meet before the lip clears. Check passage with the prongs tilted, not slid.
-  Second round not yet printed. (1) A lip that runs all the way round each prong cannot pass its hole however far the prongs
+  Second round (0.5-0.9 mm hooked lips, 1.4-2.3 % calculated strain, matte PLA) failed too: the pins went in but the
+  prongs did not spread back open and pulled out easily; cause not yet established. Don't rely on this joint as is. (1) A lip that runs all the way round each prong cannot pass its hole however far the prongs
   close: closing moves each prong toward the slot, so the lip's ends beside the slot only slide sideways and stay
   outside the hole. Cut flats on the lip and its ramp, perpendicular to the slot, low enough that the closed lip's
   corners clear the smallest hole (work it out from the lip radius, the hole radius and the deflection). Commercial

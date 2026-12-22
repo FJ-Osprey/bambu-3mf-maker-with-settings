@@ -21,6 +21,7 @@ The long-form reasoning and the sources are in the section each entry links to.
 | [Side-entry micro-servo mount](#side-entry-micro-servo-mount) | holding a micro servo in a printed block when its lead leaves the end face | designed and checked |
 | [Crush-rib socket](#crush-rib-socket) | pressing a printed part into a printed bore that has to stay put without glue | plug version seats flush but did not hold alone; lip version not reported |
 | [Ear-and-post second mount inside a shell](#ear-and-post-second-mount-inside-a-shell) | anchoring a part already located by a hole, with no fastener showing outside | designed and checked |
+| [Preloaded snap pin that turns](#preloaded-snap-pin-that-turns) | a limb or knob that pushes in once, stays in and turns stiffly | worked in the hand as test pieces (full parts and long-term hold not reported) |
 | [Lay-in cable notch at a seam](#lay-in-cable-notch-at-a-seam) | letting cables with fat plugs leave a shell that closes by twisting | designed and checked |
 | [Fold-out plate on a friction hinge](#fold-out-plate-on-a-friction-hinge) | a printed plate fixed to an existing hinge leaf (a stand, a flap) | designed and checked |
 
@@ -223,3 +224,28 @@ nowhere to go.
 
 **The same idea on a stand**: an arch open at the bottom edge of a part lowered onto a base is a lay-in slot too. Cables rest on the
 base's rim and the part comes down over them.
+
+## Preloaded snap pin that turns
+
+**Use it when** a part must push in, stay in and turn with some friction, with no loose hardware. Treat it as one-way
+if the space behind the wall is closed.
+
+**Motion**: push straight in until the lips spread behind the wall; then turn.
+
+**Numbers** (PLA, chosen by hand from a sweep):
+- Hole 6.8 mm drawn, wall 8.0 from face to catch face, lying horizontal, with a flat clipped 45 degree roof.
+- Two prongs, 1.6 thick, 5.2 wide, 16 long, rooted 7.5 deep in a pocket in the moving part; slot 3.1, round end.
+- Each prong's outer face is an arc of radius 3.45 (the 7.0 hole less 0.05) shifted outward, so closed it matches the hole.
+  Along the neck it is shifted in 0.3 (clear of the hole). At the wall's back edge it is shifted out 0.6: that is the
+  preload. The lip is 0.8 further out, starts 0.2 past the wall, is hooked back 15 degrees, with a 35 degree entry ramp.
+- The inner faces ease away toward the tips by 0.5, or the tips meet before the lips clear.
+- Unslotted locating ring on the moving part: 12.0 across, 1.5 tall, in a counterbore 0.07 per side larger. Face gap 0.2.
+- Calculated: 1.7 % strain going in, 0.7 % at rest, about 1.7 N push per prong (assumed modulus 3000 MPa).
+- Looser pair that also held: hole 7.0, preload 0.4, ring 0.15 per side, margin 0.3.
+
+**Printing**: pin horizontal, slot standing, so the prongs bend in the layer plane; prongs flat top and bottom, tree
+supports from the plate only. Give the pocket a 45 degree peaked roof (a round one grew a support post between the
+prongs) and a flat floor 0.6 below the prongs. Look at the sliced layers inside the pocket.
+
+**Failed first**: a pin that filled its hole along its whole length, twice (section 5): the hole pinched the prongs near
+the root and levered the lips in.

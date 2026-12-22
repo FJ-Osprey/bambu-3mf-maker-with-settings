@@ -50,7 +50,8 @@ printed parts are not).
   let them touch the hole only at its back edge and keep the neck clear; put the lip outside that contact point; locate
   the part on a separate unslotted ring; root the prongs deep in the part for length (lip + preload is the travel).
   Third version built on that, printed: a usable fit in matte PLA with a 7.0 hole, lip 0.8, preload 0.4 per side,
-  prongs 16 long and 1.6 thick (1.3 % calculated strain); tighter versions being tried. Slicing it: a round pocket behind the slot grew a tree support up
+  prongs 16 long and 1.6 thick (1.3 % calculated strain); a tighter one was chosen (hole 6.8, preload 0.7
+  per side against that hole): recipe in section 10, "Preloaded snap pin that turns". Slicing it: a round pocket behind the slot grew a tree support up
   between the prongs; a 45 degree peaked roof on the pocket removed it. Look at the sliced layers inside such pockets. (1) A lip that runs all the way round each prong cannot pass its hole however far the prongs
   close: closing moves each prong toward the slot, so the lip's ends beside the slot only slide sideways and stay
   outside the hole. Cut flats on the lip and its ramp, perpendicular to the slot, low enough that the closed lip's

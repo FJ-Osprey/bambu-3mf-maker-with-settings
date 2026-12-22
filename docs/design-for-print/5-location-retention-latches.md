@@ -44,7 +44,13 @@ printed parts are not).
   lip (ramp, any tail) moves in further than the lip, by about 1.5 x the lip's travel per prong length past it: widen
   the slot toward the tip or the tips meet before the lip clears. Check passage with the prongs tilted, not slid.
   Second round (0.5-0.9 mm hooked lips, 1.4-2.3 % calculated strain, matte PLA) failed too: the pins went in but the
-  prongs did not spread back open and pulled out easily; cause not yet established. Don't rely on this joint as is. (1) A lip that runs all the way round each prong cannot pass its hole however far the prongs
+  prongs did not spread back open and pulled out easily; calculated cause: the shank
+  filled the hole along its length, and a pinch near the root is levered up at the lip (0.1 mm per side at 1.5 mm
+  from the root moves a lip at 9.5 mm in by 0.9). So: print the prongs splayed, so they still push out when home;
+  let them touch the hole only at its back edge and keep the neck clear; put the lip outside that contact point; locate
+  the part on a separate unslotted ring; root the prongs deep in the part for length (lip + preload is the travel).
+  Third version built on that, not yet printed. Slicing it: a round pocket behind the slot grew a tree support up
+  between the prongs; a 45 degree peaked roof on the pocket removed it. Look at the sliced layers inside such pockets. (1) A lip that runs all the way round each prong cannot pass its hole however far the prongs
   close: closing moves each prong toward the slot, so the lip's ends beside the slot only slide sideways and stay
   outside the hole. Cut flats on the lip and its ramp, perpendicular to the slot, low enough that the closed lip's
   corners clear the smallest hole (work it out from the lip radius, the hole radius and the deflection). Commercial

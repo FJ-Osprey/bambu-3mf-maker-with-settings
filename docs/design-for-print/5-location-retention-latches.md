@@ -49,7 +49,8 @@ printed parts are not).
   from the root moves a lip at 9.5 mm in by 0.9). So: print the prongs splayed, so they still push out when home;
   let them touch the hole only at its back edge and keep the neck clear; put the lip outside that contact point; locate
   the part on a separate unslotted ring; root the prongs deep in the part for length (lip + preload is the travel).
-  Third version built on that, not yet printed. Slicing it: a round pocket behind the slot grew a tree support up
+  Third version built on that, printed: a usable fit in matte PLA with a 7.0 hole, lip 0.8, preload 0.4 per side,
+  prongs 16 long and 1.6 thick (1.3 % calculated strain); tighter versions being tried. Slicing it: a round pocket behind the slot grew a tree support up
   between the prongs; a 45 degree peaked roof on the pocket removed it. Look at the sliced layers inside such pockets. (1) A lip that runs all the way round each prong cannot pass its hole however far the prongs
   close: closing moves each prong toward the slot, so the lip's ends beside the slot only slide sideways and stay
   outside the hole. Cut flats on the lip and its ramp, perpendicular to the slot, low enough that the closed lip's

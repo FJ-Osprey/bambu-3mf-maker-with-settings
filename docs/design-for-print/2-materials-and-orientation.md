@@ -32,6 +32,14 @@ across-layers case.
   half the load between layers in CNC Kitchen's test and 0.4 almost nothing; one study measured about 11 % lost going
   from 0.1 to 0.2 (*disputed* below 0.2, *settled* that thick layers are weak).
 
+## Matching pairs: the same side up
+
+- **Parts seen side by side (a figure's two arms, a pair of handles) should show the same print face.** The bed side and
+  the top side have different textures. A symmetric part printed twice and turned round for the other side shows its
+  bed side on one and its top side on the other. Make the second one a mirror image, and print both with the visible
+  face the same way up. Mirroring in the slicer works too, if the part has no lettering or handed feature. Check that
+  any print-only feature (a peaked roof over a pocket) still points up. (2026-12-23, seen on a printed-figure design.)
+
 ## Choosing a material for a functional part on an open-frame A1 mini
 
 - **PLA**: stiffest and strongest in short tests (flat hooks: PLA 73 kg, ASA 57, PETG 55; stiffness 3300 vs 2300 vs

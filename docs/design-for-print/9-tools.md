@@ -25,6 +25,20 @@ Not recommended for functional PLA/PETG by any source read: a tap set (inserts d
 flush cutters, a heat-set insert kit with a matching soldering-iron tip, an M2/M3 screw kit, a magnet assortment.
 About $50-70 together.
 
+## Design software: Claude 3D Builds (new, beta since 2026-12-21)
+
+A design page inside Claude (paid personal plans): describe a part, get an editable model, export STL, 3MF or STEP. The help page is
+the source for the limits below; one enclosure was designed with it here, not printed yet.
+
+- Good for: a case around bought parts, seeing inside (section, explode), typing exact sizes, a parts list with assembly steps.
+- Put this guide's fit numbers in the request. It doesn't know this printer.
+- Its stress tests are estimates of one part at a time. They leave out impacts, joints and tipping, and may not fully count infill.
+- Hold a load test by what really carries the part. Fixing it at screw holes hid a 4.8 mm sag that showed when it stood on its feet;
+  an inside wall fixed it (2.4 mm) where ribs barely helped.
+- Ask for the assembly steps early: writing them is what showed that one bought part couldn't get into the case.
+- Sizes of bought parts are guesses until measured. Print the small piece that meets the part first.
+- A script in version control is still better for coupons, fit sweeps, multicolour parts and families of variants.
+
 ## Sources
 
 filamentfinders.com best 3D-printing tools; thatpainter.com best FDM accessories; siraya.tech must-have tools;
